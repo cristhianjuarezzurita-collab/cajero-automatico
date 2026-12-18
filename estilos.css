@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10243a, #176b87);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.cajero {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+
+    padding: 30px;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #12344d;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+h2 {
+    color: #176b87;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.informacion,
+.operacion,
+.resultado {
+    background: #f4f7f9;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.dato {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.dato strong {
+    color: #12344d;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+button {
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-monto {
+    background: #176b87;
+    color: white;
+}
+
+.btn-monto:hover {
+    background: #10465c;
+}
+
+.btn-monto:active {
+    transform: scale(0.96);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #bbb;
+    border-radius: 8px;
+
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.retirar {
+    width: 100%;
+    background: #159447;
+    color: white;
+}
+
+.retirar:hover {
+    background: #107337;
+}
+
+.mensaje {
+    margin-top: 15px;
+    padding: 12px;
+
+    background: #e8edf0;
+    border-radius: 8px;
+
+    text-align: center;
+    font-size: 14px;
+}
+
+.mensaje.exito {
+    background: #d5f5df;
+    color: #12652d;
+}
+
+.mensaje.error {
+    background: #ffe0e0;
+    color: #a00000;
+}
+
+.resultado {
+    text-align: center;
+}
+
+.resultado strong {
+    font-size: 28px;
+    color: #159447;
+}
+
+@media (max-width: 450px) {
+
+    .cajero {
+        padding: 18px;
+    }
+
+    .dato {
+        font-size: 14px;
+    }
+
+}
